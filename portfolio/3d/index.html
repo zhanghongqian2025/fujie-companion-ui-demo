@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="赋界科技原创动画样片，涵盖3D镜头、分镜、配音和字幕。">
+  <title>原创动画作品 · 赋界科技</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #10151c;
+      color: #edf0f4;
+      font: 16px/1.55 system-ui, "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 64rem; margin: 0 auto; padding: 3rem 1.25rem; }
+    header { margin-bottom: 2rem; }
+    header p { margin: 0; color: #c6a87c; }
+    h1 { margin: .3rem 0 0; font-size: clamp(1.9rem, 5vw, 3rem); }
+    .works { display: grid; grid-template-columns: 3fr 2fr; gap: 1.5rem; }
+    article { min-width: 0; padding: 1rem; border: 1px solid #313b49; border-radius: .75rem; background: #171e27; }
+    h2 { margin: 0 0 .35rem; font-size: 1.2rem; }
+    article p { margin: 0 0 .9rem; color: #b8c4d3; }
+    video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: .45rem; background: #0c1016; }
+    .portrait { aspect-ratio: 9 / 16; max-width: 13.5rem; }
+    a { display: inline-block; margin-top: .7rem; color: #d5c09d; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    @media (max-width: 42rem) {
+      main { padding-top: 1.75rem; }
+      .works { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>赋界科技</p>
+      <h1>原创动画作品</h1>
+    </header>
+    <div class="works">
+      <article>
+        <h2>Glasslight</h2>
+        <p>9 秒 · 3D 镜头的构图、布光与节奏</p>
+        <video controls playsinline preload="metadata" aria-label="Glasslight 视频">
+          <source src="glasslight.mp4" type="video/mp4">
+        </video>
+        <a href="glasslight.mp4" download>下载 Glasslight MP4</a>
+      </article>
+      <article>
+        <h2>Tomorrow’s Date</h2>
+        <p>48 秒 · 英文叙事、配音与字幕</p>
+        <video class="portrait" controls playsinline preload="metadata" aria-label="Tomorrow’s Date 视频">
+          <source src="tomorrows-date.mp4" type="video/mp4">
+        </video>
+        <a href="tomorrows-date.mp4" download>下载 Tomorrow’s Date MP4</a>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

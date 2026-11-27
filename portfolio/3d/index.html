@@ -26,6 +26,7 @@
     .portrait { aspect-ratio: 9 / 16; max-width: 13.5rem; }
     a { display: inline-block; margin-top: .7rem; color: #d5c09d; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .downloads { display: flex; flex-wrap: wrap; column-gap: 1rem; }
     @media (max-width: 42rem) {
       main { padding-top: 1.75rem; }
       .works { grid-template-columns: 1fr; }
@@ -53,7 +54,11 @@
         <video class="portrait" controls playsinline preload="metadata" aria-label="Tomorrow’s Date 视频">
           <source src="tomorrows-date.mp4" type="video/mp4">
         </video>
-        <a href="tomorrows-date.mp4" download>下载 Tomorrow’s Date MP4</a>
+        <div class="downloads">
+          <a href="tomorrows-date.mp4" download>下载 MP4</a>
+          <a href="tomorrows-date.en.srt" download>下载英文字幕 SRT</a>
+          <a href="tomorrows-date.zh-Hans.srt" download>下载简中文字幕 SRT</a>
+        </div>
       </article>
     </div>
   </main>
